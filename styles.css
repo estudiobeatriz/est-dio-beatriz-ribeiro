@@ -15,7 +15,7 @@ body {
     left: 0;
     width: 100%;
     height: 68px;
-    background-color: rgba(253, 251, 247, 0.92);
+    background-color: #fdfbf7eb;
     backdrop-filter: blur(8px);
     border-bottom: 1px solid #fcd8c0;
     display: flex;
@@ -49,7 +49,7 @@ body {
     font-family: 'Montserrat', sans-serif;
     font-weight: 600;
     font-size: 0.92rem;
-    color: rgb(63, 9, 9);
+    color: #3f0909;
     text-transform: uppercase;
     letter-spacing: 1.5px;
 }
@@ -124,10 +124,10 @@ input {
 }
 
 .barra {
-    background-color: rgba(253, 251, 247, 0.96);
+    background-color: #fdfbf7f5;
     backdrop-filter: blur(8px);
     border-left: 1px solid #fcd8c0;
-    box-shadow: -8px 0 25px rgba(0, 0, 0, 0.06);
+    box-shadow: -8px 0 25px #0000000f;
     height: 100vh;
     width: 320px;
     position: fixed;
@@ -155,7 +155,7 @@ input:checked ~ .barra {
     justify-content: space-between;
     text-decoration: none;
     padding: 16px 8px;
-    color: rgb(63, 9, 9);
+    color: #3f0909;
     background-color: transparent;
     border-bottom: 1px solid #f0e4d8;
     font-family: 'Montserrat', sans-serif;
@@ -200,7 +200,7 @@ input:checked ~ .barra {
     font-size: 0.85rem;
     text-transform: uppercase;
     letter-spacing: 1px;
-    box-shadow: 0 4px 12px rgba(255, 110, 151, 0.3);
+    box-shadow: 0 4px 12px #ff6e974d;
     transition: background-color 0.25s ease, transform 0.2s ease;
 }
 
@@ -310,7 +310,7 @@ main section p {
 
 .item-cilios:hover {
     transform: translateY(-5px);
-    box-shadow: 0 10px 24px rgba(255, 110, 151, 0.2);
+    box-shadow: 0 10px 24px #ff6e9733;
 }
 
 .item-cilios img {
@@ -344,7 +344,7 @@ main section p {
     margin-top: auto;
     padding: 8px 14px;
     background-color: #ffdee8;
-    color: rgb(63, 9, 9);
+    color: #3f0909;
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     font-size: 0.85rem;
@@ -446,7 +446,7 @@ main section p {
     border-radius: 50%;
     object-fit: cover;
     border: 4px solid #ffdee8;
-    box-shadow: 0 6px 18px rgba(255, 110, 151, 0.2);
+    box-shadow: 0 6px 18px #ff6e9733;
 }
 
 .bio-texto {
